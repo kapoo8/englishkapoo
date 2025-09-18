@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn English with Emoji</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="login-section">
+      <h1>Welcome</h1>
+      <input type="text" id="username" placeholder="Your name">
+      <button id="start-btn">Start</button>
+    </div>
+
+    <div id="level-section" class="hidden">
+      <h2>Select Level</h2>
+      <select id="level-select">
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+      <button id="start-level">Start Learning</button>
+      <p id="progress"></p>
+    </div>
+
+    <div id="lesson-section" class="hidden">
+      <h2 id="lesson-title"></h2>
+      <div id="word" class="emoji"></div>
+      <div id="quiz-options"></div>
+      <button id="next-word">Skip</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
